@@ -1,4 +1,4 @@
-# Release checklist 
+### Release checklist 
 
 - publish a version from master not a trunk!
 
