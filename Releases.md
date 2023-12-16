@@ -1,8 +1,12 @@
 ### Release checklist 
 
-- publish a version from master not a trunk!
-
 #### Updates
+
+Dec 15/2023 - 1.2.6
+- major upgrade from Webpack to Vite
+- storybook 7 
+- improving the export of types 
+- focus on personal, solo metrics 
 
 June 2/2023 - 1.80
 - json grid 
