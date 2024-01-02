@@ -2,6 +2,10 @@
 
 [[Releases]]
 
+### Integrations
+
+- [hootsuite](https://www.hootsuite.com/platform/integrations)
+
 ### Influencer
 
 - [creatorbee](https://www.creatorbee.co/) - social influencer media kit
