@@ -2,6 +2,10 @@
 
 #### Updates
 
+Feb 7/204 - 1.2.8
+- start of form builder experiment 
+- question/answer components
+
 Dec 15/2023 - 1.2.6
 - major upgrade from Webpack to Vite
 - storybook 7 
