@@ -2,6 +2,9 @@
 
 [[Releases]]
 
+### Config
+
+[[config & keys]]
 
 ### TODO Components 
 
