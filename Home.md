@@ -16,8 +16,6 @@
 
 ### Inspiration
 
-#### Inspiration
-
 - [Create a Component Library Fast🚀(using Vite's library mode)](https://dev.to/receter/how-to-create-a-react-component-library-using-vites-library-mode-4lma)
 - [creating your own react component library](https://blog.harveydelaney.com/creating-your-own-react-component-library/)
 - [Shopify polaris-viz](https://polaris-viz.shopify.com/)
