@@ -6,8 +6,10 @@ cross-country-config-private.js
 // see .gitignore to see its already ignored
 const publicConfig = {
   UNSPLASH_API_KEY: '',
-  RAPID_API_KEY: '800c52069cmshaaa1ef048c8b726p1a4c9cjsn45d331275803',
+  RAPID_API_KEY: '',
 };
 export default publicConfig;
 
 ```
+
+Note to self this is a public repo so don't add any keys even if they are on the free tier
