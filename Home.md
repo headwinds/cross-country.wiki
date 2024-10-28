@@ -6,9 +6,11 @@
 
 [[config & keys]]
 
-### TODO Components 
+### Top Component Organisms  
 
-[[Calendar]]
+- [[AI assisted, Threaded Microblog]]
+- [[Calendar]] - Unfinished 
+
 
 ### Potential Integrations
 
